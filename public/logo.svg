@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="120" viewBox="0 0 600 120">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#0ea5e9"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+    <style>
+      .brand{font-family:Inter, Arial, sans-serif; font-weight:700; fill:#0f172a}
+      .tag{font-family:Inter, Arial, sans-serif; font-size:14px; fill:#94a3b8}
+    </style>
+  </defs>
+  <rect width="600" height="120" rx="16" fill="#071029"/>
+  <!-- mark -->
+  <g transform="translate(28,20)">
+    <rect width="84" height="80" rx="12" fill="url(#g)"/>
+    <text x="42" y="48" text-anchor="middle" font-family="Inter, Arial" font-weight="800" font-size="36" fill="#021025">SKV</text>
+  </g>
+  <g transform="translate(140,32)">
+    <text class="brand" x="0" y="24" font-size="28" fill="#e6eef8">SAP CPI AI — SKV</text>
+    <text class="tag" x="0" y="52">Built by Sandeep Kumar Vattipally</text>
+    <text class="tag" x="0" y="72">iFlow • Groovy • Debug • Deploy</text>
+  </g>
+</svg>

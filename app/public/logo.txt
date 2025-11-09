@@ -1,0 +1,1 @@
+SAP CPI AI - SKV\nBuilt by Sandeep Kumar Vattipally\nReplace with your SVG/PNG logo in public/logo.svg or public/logo.png

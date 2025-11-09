@@ -1,0 +1,6 @@
+   ▲ Next.js 14.0.0
+   - Local:        http://localhost:3001
+
+ ⚠ Trying to load next-swc for target triple [object Object], but this target is not supported
+ ⨯ Failed to load SWC binary for android/arm64, see more info here: https://nextjs.org/docs/messages/failed-loading-swc
+[?25h
